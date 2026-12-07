@@ -1,0 +1,23 @@
+# AI/ML Learning Journey
+
+My day-by-day notes and practice code on the way to learning AI and Machine Learning.
+
+I'm starting with Python, following the [30 Days Of Python](https://github.com/Asabeneh/30-Days-Of-Python) course.
+
+## Progress
+
+| Day | Topic | What I learned | Status |
+| --- | --- | --- | --- |
+| 1 | [Introduction](1-Python/01_Day_Introduction) | Printing, comments, data types | ✅ Done |
+| 2 | [Variables and built-in functions](1-Python/02_Day_Variables_builtin_functions) | Variables, `len()`, `type()`, type casting, user input | ✅ Done |
+| 3 | [Operators](1-Python/03_Day_Operators) | Arithmetic, comparison and logical operators | ✅ Done |
+
+Click a day to see its code, exercises, and a short README with key takeaways and the mistakes I made.
+
+## How to run the code
+
+You need Python 3 installed. Then run any file from the terminal:
+
+```
+python 1-Python/03_Day_Operators/exercises/powers_table.py
+```
