@@ -11,6 +11,7 @@ I'm starting with Python, following the [30 Days Of Python](https://github.com/A
 | 1 | [Introduction](1-Python/01_Day_Introduction) | Printing, comments, data types | ✅ Done |
 | 2 | [Variables and built-in functions](1-Python/02_Day_Variables_builtin_functions) | Variables, `len()`, `type()`, type casting, user input | ✅ Done |
 | 3 | [Operators](1-Python/03_Day_Operators) | Arithmetic, comparison and logical operators | ✅ Done |
+| 4 | [Strings](1-Python/04_Day_Strings) | Creating strings, escape sequences, string formatting | 🟡 In progress |
 
 Click a day to see its code, exercises, and a short README with key takeaways and the mistakes I made.
 
