@@ -17,4 +17,6 @@
 - `user_input.py` – taking input from the user
 
 ## Exercises
-- `exercises/exercises.py` – arithmetic on two numbers, circle area and circumference, user input
+- `exercises/arithmetic.py` – Level 2, 4: arithmetic on `num_one` and `num_two`
+- `exercises/circle.py` – Level 2, 5: area and circumference of a circle
+- `exercises/user_details.py` – Level 2, 6: first name, last name, country and age from `input()`

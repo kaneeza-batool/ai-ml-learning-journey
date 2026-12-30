@@ -1,4 +1,4 @@
-# variables
+# Variables
 first_name = "Kaneeza"
 last_name = "Batool"
 country = "Pakistan"
@@ -13,29 +13,24 @@ personal_info = {
     "city": "Sukkur",
 }
 
-# printing the values stored in the variables
-print("First name:", first_name)
-print("First name length:", len(first_name))
-print("Last name:", last_name)
-print("Last name length:", len(last_name))
-print("Country:", country)
-print("City:", city)
-print("Age:", age)
-print("Married:", is_married)
-print("Skills:", skills)
+# Printing the Values Stored in the Variables
+print("First name:", first_name)  # First name: Kaneeza
+print("First name length:", len(first_name))  # First name length: 7
+print("Last name:", last_name)  # Last name: Batool
+print("Last name length:", len(last_name))  # Last name length: 6
+print("Country:", country)  # Country: Pakistan
+print("City:", city)  # City: Sukkur
+print("Age:", age)  # Age: 98
+print("Married:", is_married)  # Married: False
+print("Skills:", skills)  # Skills: ['HTML', 'CSS', 'JS', 'React', 'Python']
+# Personal information: {'firstname': 'Kaneeza', 'lastname': 'Batool', 'country': 'Pakistan', 'city': 'Sukkur'}
 print("Personal information:", personal_info)
 
-# declaring multiple variables in a line
-first_name, last_name, country, age, is_married = (
-    "Kaneeza",
-    "Batool",
-    "Pakistan",
-    98,
-    False,
-)
-print(first_name, last_name, country, age, is_married)
-print("First name:", first_name)
-print("Last name:", last_name)
-print("Country:", country)
-print("Age:", age)
-print("Married:", is_married)
+# Declaring Multiple Variables in a Line
+first_name, last_name, country, age, is_married = "Kaneeza", "Batool", "Pakistan", 98, False
+print(first_name, last_name, country, age, is_married)  # Kaneeza Batool Pakistan 98 False
+print("First name:", first_name)  # First name: Kaneeza
+print("Last name:", last_name)  # Last name: Batool
+print("Country:", country)  # Country: Pakistan
+print("Age:", age)  # Age: 98
+print("Married:", is_married)  # Married: False

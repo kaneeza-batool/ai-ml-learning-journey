@@ -1,36 +1,36 @@
-# Strings
+# Creating a String
 letter = "P"
-print(letter)
+print(letter)  # P
 print(len(letter))  # 1
 
 greeting = "Hello, World!"
-print(greeting)
+print(greeting)  # Hello, World!
 print(len(greeting))  # 13
 
 sentence = "I hope you are enjoying 30 days of Python Challenge"
-print(sentence)
+print(sentence)  # I hope you are enjoying 30 days of Python Challenge
 
-# Multiline strings
+# Multiline String - using triple double quotes
 multiline_string = """I am a teacher and enjoy teaching.
 I didn't find anything as rewarding as empowering people.
 That is why I created 30 days of python."""
-print(multiline_string)
+print(multiline_string)  # prints the 3 lines
 
-# Another way of doing the same thing
-multiline_string = """I am a teacher and enjoy teaching.
+# Multiline String - another way, using triple single quotes
+multiline_string = '''I am a teacher and enjoy teaching.
 I didn't find anything as rewarding as empowering people.
-That is why I created 30 days of python."""
-print(multiline_string)
+That is why I created 30 days of python.'''
+print(multiline_string)  # prints the 3 lines
 
-# String concatenation
+# String Concatenation
 first_name = "Kaneeza"
 last_name = "Batool"
 space = " "
 full_name = first_name + space + last_name
 print(full_name)  # Kaneeza Batool
 
-# Checking the length of a string using len() built-in function
+# Checking the Length of a String using len()
 print(len(first_name))  # 7
 print(len(last_name))  # 6
 print(len(first_name) > len(last_name))  # True
-print(len(full_name))  # 13
+print(len(full_name))  # 14 - 7 + 1 (space) + 6

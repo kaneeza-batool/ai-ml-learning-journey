@@ -1,10 +1,10 @@
-# Single line comment
+# Single Line Comment
 
 # This is the first comment
 # This is the second comment
 # Python is eating the world
 
-# Multi line comment
+# Multiline Comment
 
 """This is a multiline comment
 multiline comment takes multiple lines

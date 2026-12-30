@@ -22,9 +22,9 @@
 - `logical_operators.py`
 
 ## Exercises
-- `exercises/geometry.py` – area and perimeter of a triangle, rectangle and circle
-- `exercises/slope_and_distance.py` – slope, intercepts, Euclidean distance, and `y = x² + 6x + 9` (y is 0 when x = -3)
-- `exercises/strings_and_comparisons.py` – `in`, `and`, even check, type comparisons
-- `exercises/weekly_pay.py` – hours × rate
-- `exercises/seconds_lived.py` – years → seconds
-- `exercises/powers_table.py` – table of n, n², n³
+- `exercises/geometry.py` – 4–7: area and perimeter of a triangle, rectangle and circle
+- `exercises/slope_and_distance.py` – 8–11: slope, intercepts, Euclidean distance, and `y = x² + 6x + 9` (y is 0 when x = -3)
+- `exercises/strings_and_comparisons.py` – 12–20: `in`, `and`, even check, type comparisons
+- `exercises/weekly_pay.py` – 21: hours × rate
+- `exercises/seconds_lived.py` – 22: years → seconds
+- `exercises/powers_table.py` – 23: table of n, n², n³

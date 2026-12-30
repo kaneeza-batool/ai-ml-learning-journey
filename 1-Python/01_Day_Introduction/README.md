@@ -16,4 +16,4 @@
 - `datatypes.py` – checking types with `type()`
 
 ## Exercises
-- `exercises/euclidean_distance.py` – distance between two points: `((x2 - x1) ** 2 + (y2 - y1) ** 2) ** 0.5`
+- `exercises/euclidean_distance.py` – Level 3, 2: distance between two points: `((x2 - x1) ** 2 + (y2 - y1) ** 2) ** 0.5`

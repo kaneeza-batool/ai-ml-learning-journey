@@ -1,18 +1,18 @@
-# Escape Sequences
-# \n: new line
-# \t: Tab means(8 spaces)
-# \\: Back slash
+# Escape Sequences in Strings
+# \n: New line
+# \t: Tab (moves to the next tab stop, usually 8 spaces in a terminal)
+# \\: Backslash
 # \': Single quote (')
 # \": Double quote (")
 
-print("I hope everyone is enjoying the Python Challenge. \nAre you ?")  # line break
-print("Days\tTopics\tExcercises")  # adding tab space or 4 spaces
-print("Day 1\t5\t5")
-print("Day 2\t6\t20")
-print("Day 3\t5\t23")
-print("Day 3\t5\t23")
-print("Day 4\t1\t35")
-print("This is a backlash symbo (\\)")  # To write a backslash
-print(
-    'In every programming language it starts with "Hello, World!"'
-)  # to write a double quote inside a single quote
+# I hope everyone is enjoying the Python Challenge.
+# Are you ?
+print("I hope everyone is enjoying the Python Challenge. \nAre you ?")  # \n breaks the line
+print("Days\tTopics\tExercises")  # Days    Topics  Exercises
+print("Day 1\t5\t5")  # Day 1   5       5
+print("Day 2\t6\t20")  # Day 2   6       20
+print("Day 3\t5\t23")  # Day 3   5       23
+print("Day 3\t5\t23")  # Day 3   5       23
+print("Day 4\t1\t35")  # Day 4   1       35
+print("This is a backslash symbol (\\)")  # This is a backslash symbol (\)
+print('In every programming language it starts with "Hello, World!"')  # In every programming language it starts with "Hello, World!"

@@ -1,5 +1,4 @@
-# Built-in functions
+# Built-in Functions
+print(len("Hello, World!"))  # 13
 
-print(len("Hello, World!"))
-
-help("keywords")
+help("keywords")  # prints the list of Python keywords
