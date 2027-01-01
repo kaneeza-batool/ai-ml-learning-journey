@@ -6,6 +6,8 @@ I'm starting with Python, following the [30 Days Of Python](https://github.com/A
 
 ## Progress
 
+**6 / 30 days done** · Up next: Day 7 – Sets
+
 | Day | Topic | What I learned | Status |
 | --- | --- | --- | --- |
 | 1 | [Introduction](1-Python/01_Day_Introduction) | Printing, comments, data types | ✅ Done |
