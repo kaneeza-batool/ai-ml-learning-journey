@@ -13,6 +13,7 @@ I'm starting with Python, following the [30 Days Of Python](https://github.com/A
 | 3 | [Operators](1-Python/03_Day_Operators) | Arithmetic, comparison and logical operators | ✅ Done |
 | 4 | [Strings](1-Python/04_Day_Strings) | Creating strings, escape sequences, string formatting, indexing and slicing, string methods | ✅ Done |
 | 5 | [Lists](1-Python/05_Day_Lists) | Creating lists, indexing, unpacking and slicing, adding and removing items, copying, joining, sorting | ✅ Done |
+| 6 | [Tuples](1-Python/06_Day_Tuples) | Creating tuples, indexing and slicing, unpacking, changing to a list, joining, deleting | ✅ Done |
 
 Click a day to see its code, exercises, and a short README with key takeaways and the mistakes I made.
 
